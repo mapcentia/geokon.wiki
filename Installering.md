@@ -1,29 +1,32 @@
 Herunder følger en vejledning i at få Vidi op at køre på Windows (testet på Win 7 og Win10)
 
 **Installer Node og Npm:**   
-[https://nodejs.org/dist/v6.11.4/node-v6.11.4-x64.msi](https://nodejs.org/dist/v6.11.4/node-v6.11.4-x64.msi)
+[https://nodejs.org/dist/v14.10.1/node-v14.10.1-x64.msi](https://nodejs.org/dist/v14.10.1/node-v14.10.1-x64.msi)
 
 **Installer Grunt-cli:**  
 npm install -g grunt-cli
 
 **Installer Git**  
-[https://github.com/git-for-windows/git/releases/download/v2.14.2.windows.1/Git-2.14.2-64-bit.exe](https://github.com/git-for-windows/git/releases/download/v2.14.2.windows.1/Git-2.14.2-64-bit.exe)
+[https://github.com/git-for-windows/git/releases/download/v2.28.0.windows.1/Git-2.28.0-64-bit.exe](https://github.com/git-for-windows/git/releases/download/v2.28.0.windows.1/Git-2.28.0-64-bit.exe)
 
 **Launch "Git Bash" fra Start (eller hvordan man nu har valgt at bruge Git)**  
 
 **Clone Vidi source til det dir du vil have det i:**  
 git clone https://github.com/mapcentia/vidi.git
 
-**Skift til vidi dir:**  
-cd vidi
+**Skift til vidi/extensions dir:**  
+cd vidi/extensions   
+
+**Clone Geokon extension source:**  
+git clone https://github.com/mapcentia/vidi.git
+
+**Skift tilbage til vidi/ dir:   
+cd ..   
 
 **Installer npm moduler:**  
 npm install
 
-**Kopier standard config'en til en ny config fil:**  
-cp config/config.dist.js config/config.js
-
-**Editer config/config.js og ret "WHAT_BACKEND" til "gc2" på linje 13**  
+**Kopier config.js filen til vidi/config dir**  
 
 **Transpile kode og templates:**  
 grunt hogan browserify
@@ -32,4 +35,4 @@ grunt hogan browserify
 node .
 
 **I en browser gå til:**  
-http://127.0.0.1:3000/app/mydb/public
+http://127.0.0.1:3000/app/geokon/?token=[permatoken]&client=978&locale=da_DK&config=978.json
