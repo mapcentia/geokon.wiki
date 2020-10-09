@@ -20,7 +20,7 @@ cd vidi/extensions
 **Clone Geokon extension source:**  
 git clone https://github.com/mapcentia/geokon.git
 
-**Skift tilbage til vidi/ dir:   
+**Skift tilbage til vidi/ dir:**   
 cd ..   
 
 **Installer npm moduler:**  
