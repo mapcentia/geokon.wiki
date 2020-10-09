@@ -18,7 +18,7 @@ git clone https://github.com/mapcentia/vidi.git
 cd vidi/extensions   
 
 **Clone Geokon extension source:**  
-git clone https://github.com/mapcentia/vidi.git
+git clone https://github.com/mapcentia/geokon.git
 
 **Skift tilbage til vidi/ dir:   
 cd ..   
